@@ -1,1 +1,8 @@
+title: "Wire Wizard"
+description: "Electrical and plumbing maintenance services in Trinidad and Tobago."
 
+url: "https://lbdtt.github.io"
+baseurl: "/wire-wizard"
+
+markdown: kramdown
+permalink: pretty
