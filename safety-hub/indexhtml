@@ -1,1 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Electrical and plumbing safety information for households in Trinidad and Tobago.">
+  <title>Safety Hub | WireWizard</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="WireWizard home">Wire<span>Wizard</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="../about.html">About</a><a href="../services.html">Services</a>
+      <a href="index.html" aria-current="page">Safety Hub</a><a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="page-heading"><div class="container"><h1>WireWizard Safety Hub</h1><p>Practical household electrical and plumbing safety reminders for Trinidad &amp; Tobago.</p></div></div>
+<main><div class="container">
+  <section class="section">
+    <h2>1. Electrical Safety at Home</h2>
+    <ul class="check-list">
+      <li>Do not overload socket outlets or extension leads.</li>
+      <li>Keep electrical equipment and connections away from water.</li>
+      <li>Stop using damaged plugs, cords, sockets or appliances.</li>
+      <li>Use a qualified and competent electrician for electrical installation and repair work.</li>
+      <li>Do not remove covers from distribution boards or attempt live electrical repairs.</li>
+    </ul>
+    <div class="notice danger"><strong>Warning</strong>If you see sparks, smoke, burning smells, exposed live conductors or feel an electric shock, keep away. Do not touch the person or equipment while it may be live. Isolate the supply only if it is safe to do so and contact the appropriate emergency service or a qualified professional.</div>
+  </section>
+  <section class="section">
+    <h2>2. Appliances and Equipment</h2>
+    <div class="grid">
+      <article class="card"><h3>Refrigerator / Freezer</h3><p>Check the plug and cord for heat or damage. Allow ventilation around the appliance and avoid connecting it through overloaded adaptors.</p></article>
+      <article class="card"><h3>Air Conditioning</h3><p>Watch for repeated breaker trips, unusual smells, damaged cables or water near electrical components. Arrange professional inspection.</p></article>
+      <article class="card"><h3>Water Pump</h3><p>Keep electrical controls protected from water. Investigate unusual noise, overheating, leaks or repeated tripping promptly.</p></article>
+      <article class="card"><h3>Washer / Dryer</h3><p>Keep the area dry, inspect cords and plugs, and follow the manufacturer's installation and ventilation instructions.</p></article>
+      <article class="card"><h3>Televisions / Electronics</h3><p>Use suitable surge protection where appropriate and disconnect equipment safely during electrical storms if advised by the manufacturer.</p></article>
+    </div>
+  </section>
+  <section class="section">
+    <h2>3. Plumbing Safety</h2>
+    <ul class="check-list">
+      <li>Know where the main water shut-off valve is located.</li>
+      <li>Repair leaks promptly to reduce water damage and slip hazards.</li>
+      <li>Do not pour grease, oils or unsuitable materials into drains.</li>
+      <li>Look for damp patches, corrosion, unusual water pressure or unexplained increases in water use.</li>
+      <li>Keep water away from electrical outlets, appliances and distribution equipment.</li>
+    </ul>
+  </section>
+  <section class="section">
+    <h2>4. Signs That Need Attention</h2>
+    <ul class="check-list">
+      <li>Frequent breaker tripping or flickering lights.</li>
+      <li>Burning odour, buzzing sounds, hot switches or discoloured outlets.</li>
+      <li>Water leaking near electrical equipment.</li>
+      <li>Sudden loss of water pressure or persistent pipe leaks.</li>
+      <li>Repeated appliance faults or unexplained power interruptions.</li>
+    </ul>
+    <div class="notice"><strong>Important</strong>Do not repeatedly reset a breaker that trips. Leave the affected circuit off if it is safe to do so and arrange an assessment by a qualified electrician.</div>
+  </section>
+  <section class="section">
+    <h2>5. Household Power-Supply Incident Log</h2>
+    <p>Use this record to keep track of an electrical supply problem before contacting your electricity provider or a qualified electrician. Do not approach damaged utility equipment or attempt repairs.</p>
+    <form id="incident-log">
+      <div class="form-grid">
+        <div class="form-field"><label for="incident-date">Date</label><input id="incident-date" type="date"></div>
+        <div class="form-field"><label for="incident-time">Time</label><input id="incident-time" type="time"></div>
+        <div class="form-field full"><label for="incident-address">General area / community (do not enter sensitive personal details)</label><input id="incident-address" type="text" placeholder="e.g. Princes Town"></div>
+        <div class="form-field full"><label for="incident-appliances">Appliances or equipment affected</label><textarea id="incident-appliances" placeholder="List affected appliances and what happened"></textarea></div>
+        <div class="form-field full"><label for="incident-observations">Observations (flickering, outage, unusual sound, etc.)</label><textarea id="incident-observations"></textarea></div>
+        <div class="form-field"><label for="incident-reference">Utility complaint / reference number</label><input id="incident-reference" type="text"></div>
+        <div class="form-field"><label for="incident-action">Action taken</label><input id="incident-action" type="text" placeholder="e.g. Reported to utility provider"></div>
+      </div>
+      <p class="form-note">This form does not transmit or save information to WireWizard. Use the Print / Save PDF button to keep a local copy on your device.</p>
+      <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+    </form>
+  </section>
+  <section class="section contact-panel">
+    <h2>Need professional assistance?</h2>
+    <p>Contact WireWizard to discuss an electrical or plumbing maintenance concern.</p>
+    <a class="btn" href="../contact.html">Contact WireWizard</a>
+  </section>
+  <p class="small">Disclaimer: This page provides general educational information, not a substitute for a site assessment, professional advice, utility instructions or emergency response. Follow applicable Trinidad &amp; Tobago requirements and the equipment manufacturer's instructions.</p>
+</div></main>
+<footer class="site-footer"><div class="container"><p><strong>WireWizard Electrical &amp; Plumbing Maintenance</strong></p><p>Trinidad &amp; Tobago | <a href="tel:+18682905953">+1 (868) 290-5953</a> | <a href="mailto:lon_daly@hotmail.com">lon_daly@hotmail.com</a></p><p>&copy; <span data-current-year>2026</span> WireWizard. All rights reserved.</p></div></footer>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
 
